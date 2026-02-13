@@ -1,0 +1,90 @@
+@import "@mantine/core/styles.css";
+@import "@mantine/notifications/styles.css";
+
+:root {
+	--pm-bg: #0d111c;
+	--pm-surface: #131a2a;
+	--pm-surface-hover: #172035;
+	--pm-surface-active: #1c2740;
+	--pm-border: #1e293b;
+	--pm-border-hover: #334155;
+	--pm-text: #e2e8f0;
+	--pm-text-secondary: #94a3b8;
+	--pm-text-muted: #64748b;
+	--pm-green: #22c55e;
+	--pm-green-bg: rgba(34, 197, 94, 0.15);
+	--pm-red: #ef4444;
+	--pm-red-bg: rgba(239, 68, 68, 0.15);
+	--pm-blue: #3b82f6;
+	--pm-blue-bg: rgba(59, 130, 246, 0.12);
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	background-color: var(--pm-bg);
+	color: var(--pm-text);
+	min-height: 100vh;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+* {
+	scrollbar-width: thin;
+	scrollbar-color: var(--pm-border) transparent;
+}
+
+*::-webkit-scrollbar {
+	width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+	background-color: var(--pm-border);
+	border-radius: 3px;
+}
+
+.mantine-Card-root {
+	border-color: var(--pm-border) !important;
+	transition: border-color 150ms ease;
+}
+
+.mantine-Card-root:hover {
+	border-color: var(--pm-border-hover) !important;
+}
+
+.mantine-TextInput-input,
+.mantine-PasswordInput-input,
+.mantine-Textarea-input,
+.mantine-NumberInput-input,
+.mantine-Autocomplete-input,
+.mantine-TagsInput-input,
+.mantine-Select-input {
+	background-color: var(--pm-bg) !important;
+	border-color: var(--pm-border) !important;
+	color: var(--pm-text) !important;
+}
+
+.mantine-TextInput-input:focus,
+.mantine-PasswordInput-input:focus,
+.mantine-Textarea-input:focus,
+.mantine-NumberInput-input:focus,
+.mantine-Autocomplete-input:focus,
+.mantine-TagsInput-input:focus,
+.mantine-Select-input:focus {
+	border-color: var(--pm-blue) !important;
+}
+
+.mantine-Menu-dropdown {
+	background-color: var(--pm-surface) !important;
+	border-color: var(--pm-border) !important;
+}

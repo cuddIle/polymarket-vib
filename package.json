@@ -1,0 +1,49 @@
+{
+	"name": "polymarket",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev --turbopack",
+		"build": "next build",
+		"start": "next start",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"format": "biome format --write .",
+		"docker:up": "docker compose up -d",
+		"docker:down": "docker compose down",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"dependencies": {
+		"@mantine/core": "^7.15.0",
+		"@mantine/hooks": "^7.15.0",
+		"@mantine/notifications": "^7.15.0",
+		"bcryptjs": "^2.4.3",
+		"jose": "^5.9.0",
+		"next": "^15.2.0",
+		"pg": "^8.13.0",
+		"react": "^19.0.0",
+		"react-dom": "^19.0.0",
+		"recharts": "^2.15.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^1.9.0",
+		"@playwright/test": "^1.58.2",
+		"@testing-library/dom": "^10.4.1",
+		"@testing-library/jest-dom": "^6.9.1",
+		"@testing-library/react": "^16.3.2",
+		"@testing-library/user-event": "^14.6.1",
+		"@types/bcryptjs": "^2.4.6",
+		"@types/node": "^22.0.0",
+		"@types/pg": "^8.11.0",
+		"@types/react": "^19.0.0",
+		"@types/react-dom": "^19.0.0",
+		"@vitejs/plugin-react": "^5.1.4",
+		"jsdom": "^28.0.0",
+		"postcss": "^8.4.0",
+		"postcss-preset-mantine": "^1.17.0",
+		"postcss-simple-vars": "^7.0.0",
+		"typescript": "^5.7.0",
+		"vitest": "^4.0.18"
+	}
+}
